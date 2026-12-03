@@ -1,0 +1,16 @@
+torch
+scipy
+onnxruntime
+joblib
+pyyaml
+easydict
+python-box
+tqdm
+pygame
+zmq
+pynput
+pydantic
+msgpack
+msgpack-numpy
+colorlog
+mujoco==3.11.0

@@ -1,0 +1,16 @@
+{
+  "domain_id": 0,
+  "lowstate_topic": "rt/lowstate",
+  "lowcmd_topic": "rt/lowcmd",
+  "odom_topic": "rt/odommodestate",
+  "lowstate_max_age_s": 0.05,
+  "odom_max_age_s": 0.05,
+  "policy_max_age_s": 0.1,
+  "lowstate_min_hz": 400.0,
+  "odom_min_hz": 50.0,
+  "observe_s": 2.0,
+  "release_attempts": 5,
+  "rpc_timeout_s": 2.0,
+  "motor_dt_s": 0.002,
+  "final_damping_s": 0.5
+}

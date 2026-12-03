@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "mat_touch": false,
+  "max_torque_ratio": 1.0,
+  "returned_to_loco_5s": true,
+  "failure": "",
+  "final_position": [
+    10.015761779064077,
+    0.44342540299869687,
+    0.7883481657040146
+  ],
+  "simulated_seconds": 24.919999999997067,
+  "startup_support": "base held during RAMP only",
+  "seed": 0,
+  "placement_jitter": 0.0,
+  "friction_scale": 1.0,
+  "proprioceptive_delay_steps": 0,
+  "control_mode": "automatic",
+  "mode": "LOCO",
+  "reason": "",
+  "transitions": [
+    [
+      0.0,
+      "RAMP"
+    ],
+    [
+      3.019999999999889,
+      "LOCO"
+    ],
+    [
+      6.039999999999557,
+      "PREPARE"
+    ],
+    [
+      9.539999999999855,
+      "GV"
+    ],
+    [
+      18.860000000000426,
+      "RETURN"
+    ],
+    [
+      19.87999999999986,
+      "LOCO"
+    ]
+  ],
+  "selected_key": "j"
+}

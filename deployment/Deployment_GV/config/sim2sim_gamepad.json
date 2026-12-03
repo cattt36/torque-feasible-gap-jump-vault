@@ -1,0 +1,34 @@
+{
+  "backend": "sim",
+  "defaults": {
+    "loco": "wo_gait",
+    "preset": "C1",
+    "seconds": 600.0,
+    "viewer": true,
+    "seed": 0,
+    "placement_jitter": 0.0,
+    "friction_scale": 1.0,
+    "latency": 0.0
+  },
+  "controls": {
+    "mode": "manual",
+    "gamepad": {
+      "device": "auto",
+      "layout": "auto",
+      "note": "Logitech F710 D or X mode; Back=Select, LB/RB=L1/R1. Same logical names as the Unitree remote."
+    },
+    "keyboard": {
+      "s": "stand",
+      "j": "jump",
+      "v": "vault",
+      "d": "stop",
+      "q": "quit"
+    },
+    "remote": {
+      "Start": "stand",
+      "X": "jump",
+      "Y": "vault",
+      "A": "stop"
+    }
+  }
+}

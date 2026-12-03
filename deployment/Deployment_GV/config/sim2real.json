@@ -1,0 +1,23 @@
+{
+  "backend": "real",
+  "defaults": {
+    "loco": "wo_gait",
+    "input_mode": "keys",
+    "hardware_config": "config/real_g1.json"
+  },
+  "controls": {
+    "keyboard": {
+      "s": "stand",
+      "j": "jump",
+      "v": "vault",
+      "d": "stop",
+      "q": "quit"
+    },
+    "remote": {
+      "Start": "stand",
+      "X": "jump",
+      "Y": "vault",
+      "A": "stop"
+    }
+  }
+}

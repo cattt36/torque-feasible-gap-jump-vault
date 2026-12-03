@@ -1,0 +1,2259 @@
+{
+  "summary": {
+    "C1": {
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8388698745050667,
+        1.0
+      ],
+      "returned_to_loco": 20,
+      "max_torque_ratio": 1.0,
+      "nominal_success": true
+    },
+    "C3": {
+      "successes": 20,
+      "trials": 20,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8388698745050667,
+        1.0
+      ],
+      "returned_to_loco": 20,
+      "max_torque_ratio": 1.0,
+      "nominal_success": true
+    }
+  },
+  "rows": [
+    {
+      "preset": "C1",
+      "seed": 3,
+      "jitter": 0.02,
+      "friction": 0.9848362301924931,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.000313057555694,
+        0.45014286938824405,
+        0.7882207665717513
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9848362301924931,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 0,
+      "jitter": 0.0,
+      "friction": 1.0,
+      "latency": 0.0,
+      "group": "nominal",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.015761779064077,
+        0.44342540299869687,
+        0.7883481657040146
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.0,
+      "friction_scale": 1.0,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 5,
+      "jitter": 0.02,
+      "friction": 1.0436751922996277,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.935354967337142,
+        0.45287192071124566,
+        0.788192248949565
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0436751922996277,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 8,
+      "jitter": 0.02,
+      "friction": 1.0106609211965791,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.800941865814863,
+        0.2992330971803716,
+        0.7884167792764185
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0106609211965791,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 1,
+      "jitter": 0.02,
+      "friction": 1.0289779275363378,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.988934145083256,
+        0.4463515933019339,
+        0.7882805068308174
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0289779275363378,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 6,
+      "jitter": 0.02,
+      "friction": 1.0949066345337684,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.753009142845995,
+        0.36302265228569996,
+        0.788432028093917
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0949066345337684,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 2,
+      "jitter": 0.02,
+      "friction": 0.9153501638129515,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.961208746506895,
+        0.3884259335694997,
+        0.7884970207805273
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9153501638129515,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 4,
+      "jitter": 0.02,
+      "friction": 1.0044991057227668,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.891425925338662,
+        0.45674144171979075,
+        0.7882914781829808
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0044991057227668,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 0,
+      "jitter": 0.02,
+      "friction": 0.9453174401808639,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.955149672539608,
+        0.402689601690714,
+        0.7884297117445223
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9453174401808639,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 9,
+      "jitter": 0.02,
+      "friction": 1.0323646040312537,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.984473483283905,
+        0.38394989880847924,
+        0.7882148746593022
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0323646040312537,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 7,
+      "jitter": 0.02,
+      "friction": 0.9306648165846254,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.0202015090538,
+        0.4188674354657468,
+        0.7884184276694715
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9306648165846254,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 10,
+      "jitter": 0.02,
+      "friction": 0.92650368957938,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.982812391933368,
+        0.44893197250542183,
+        0.7881894710261478
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.92650368957938,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 11,
+      "jitter": 0.02,
+      "friction": 0.9355472570154804,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.968479388949426,
+        0.3436695298739648,
+        0.7885051277819669
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9355472570154804,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 14,
+      "jitter": 0.02,
+      "friction": 1.0498331793331404,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.076705785537682,
+        0.4659594021180225,
+        0.7883176978734163
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0498331793331404,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 13,
+      "jitter": 0.02,
+      "friction": 1.067048919354745,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.872004059420616,
+        0.3923434441773151,
+        0.787540125594969
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.067048919354745,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C3",
+      "seed": 0,
+      "jitter": 0.0,
+      "friction": 1.0,
+      "latency": 0.0,
+      "group": "nominal",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.671135089050317,
+        0.7373126062145055,
+        0.7882552786553172
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.0,
+      "friction_scale": 1.0,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C1",
+      "seed": 12,
+      "jitter": 0.02,
+      "friction": 0.9094710292865135,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.965528624011077,
+        0.46293172826446677,
+        0.7881750194183152
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9094710292865135,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 15,
+      "jitter": 0.02,
+      "friction": 0.9878803452073738,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.0744016719636,
+        0.4385739027378858,
+        0.7883935056827794
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9878803452073738,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C3",
+      "seed": 0,
+      "jitter": 0.02,
+      "friction": 0.9453174401808639,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.68876891434568,
+        0.7896710479715451,
+        0.7882681284727636
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9453174401808639,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C1",
+      "seed": 17,
+      "jitter": 0.02,
+      "friction": 1.0229424470236241,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.886028103625971,
+        0.3939398914255012,
+        0.7877550743483009
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0229424470236241,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 16,
+      "jitter": 0.02,
+      "friction": 0.9831385473326701,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.961581282769338,
+        0.4556006039569201,
+        0.7880804455381233
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9831385473326701,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 18,
+      "jitter": 0.02,
+      "friction": 1.0908995555724046,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        10.04086277079145,
+        0.35978005582469463,
+        0.7884639543083131
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0908995555724046,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C1",
+      "seed": 19,
+      "jitter": 0.02,
+      "friction": 1.0183821261844694,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.89247710229897,
+        0.3994251262490897,
+        0.788100069427945
+      ],
+      "simulated_seconds": 24.919999999997067,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0183821261844694,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.860000000000426,
+          "RETURN"
+        ],
+        [
+          19.87999999999986,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "j"
+    },
+    {
+      "preset": "C3",
+      "seed": 2,
+      "jitter": 0.02,
+      "friction": 0.9153501638129515,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.780893585775056,
+        0.8077311964977381,
+        0.7885939526483499
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9153501638129515,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 1,
+      "jitter": 0.02,
+      "friction": 1.0289779275363378,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.582480279375766,
+        0.8125947229403648,
+        0.7882577034731676
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0289779275363378,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 3,
+      "jitter": 0.02,
+      "friction": 0.9848362301924931,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.693285819415726,
+        0.7104296700711774,
+        0.7883941727063819
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9848362301924931,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 10,
+      "jitter": 0.02,
+      "friction": 0.92650368957938,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.684704570746526,
+        0.7262883495226214,
+        0.788273079111369
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.92650368957938,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 5,
+      "jitter": 0.02,
+      "friction": 1.0436751922996277,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.650820202111673,
+        0.7903145823563337,
+        0.788002628685992
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0436751922996277,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 4,
+      "jitter": 0.02,
+      "friction": 1.0044991057227668,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.725755628453998,
+        0.825237665012458,
+        0.7881142283772147
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0044991057227668,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 6,
+      "jitter": 0.02,
+      "friction": 1.0949066345337684,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.716040426603916,
+        0.7894262012498201,
+        0.7883759603195104
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0949066345337684,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 11,
+      "jitter": 0.02,
+      "friction": 0.9355472570154804,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.69816589575035,
+        0.7409399508279285,
+        0.7881863233994292
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9355472570154804,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 9,
+      "jitter": 0.02,
+      "friction": 1.0323646040312537,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.696843682666636,
+        0.7881227527770379,
+        0.7883079485190156
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0323646040312537,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 7,
+      "jitter": 0.02,
+      "friction": 0.9306648165846254,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.679966075180886,
+        0.8178588774077122,
+        0.7881449305162219
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9306648165846254,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 8,
+      "jitter": 0.02,
+      "friction": 1.0106609211965791,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.778687427474956,
+        0.8144769952741154,
+        0.7886276222241014
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0106609211965791,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 13,
+      "jitter": 0.02,
+      "friction": 1.067048919354745,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.647952173889118,
+        0.7214784501324072,
+        0.7882572414074797
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.067048919354745,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 12,
+      "jitter": 0.02,
+      "friction": 0.9094710292865135,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.670224600434588,
+        0.7318181733748242,
+        0.7883430557759196
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9094710292865135,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 14,
+      "jitter": 0.02,
+      "friction": 1.0498331793331404,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.707833035343125,
+        0.7300302322819391,
+        0.7884086399158534
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0498331793331404,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 15,
+      "jitter": 0.02,
+      "friction": 0.9878803452073738,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.68560219196745,
+        0.7377558558740163,
+        0.788309323788975
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9878803452073738,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 16,
+      "jitter": 0.02,
+      "friction": 0.9831385473326701,
+      "latency": 0.0,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.658013433433766,
+        0.7521419517379108,
+        0.7881474177289446
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 0.9831385473326701,
+      "proprioceptive_delay_steps": 0,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 17,
+      "jitter": 0.02,
+      "friction": 1.0229424470236241,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.702626907461632,
+        0.7935723787172606,
+        0.7882760347790881
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0229424470236241,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 19,
+      "jitter": 0.02,
+      "friction": 1.0183821261844694,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.719900847343697,
+        0.7815458606459625,
+        0.7878275060430344
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0183821261844694,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    },
+    {
+      "preset": "C3",
+      "seed": 18,
+      "jitter": 0.02,
+      "friction": 1.0908995555724046,
+      "latency": 0.02,
+      "group": "perturbed",
+      "success": true,
+      "mat_touch": false,
+      "max_torque_ratio": 1.0,
+      "returned_to_loco_5s": true,
+      "failure": "",
+      "final_position": [
+        9.684061138760562,
+        0.8237524857978998,
+        0.7880849797590928
+      ],
+      "simulated_seconds": 24.359999999997378,
+      "startup_support": "base held during RAMP only",
+      "placement_jitter": 0.02,
+      "friction_scale": 1.0908995555724046,
+      "proprioceptive_delay_steps": 1,
+      "control_mode": "automatic",
+      "mode": "LOCO",
+      "reason": "",
+      "transitions": [
+        [
+          0.0,
+          "RAMP"
+        ],
+        [
+          3.019999999999889,
+          "LOCO"
+        ],
+        [
+          6.039999999999557,
+          "PREPARE"
+        ],
+        [
+          9.539999999999855,
+          "GV"
+        ],
+        [
+          18.300000000000736,
+          "RETURN"
+        ],
+        [
+          19.32000000000017,
+          "LOCO"
+        ]
+      ],
+      "selected_key": "v"
+    }
+  ],
+  "design": "Fixed nominal map; actual box/mat XY \u00b12 cm, friction 0.9\u20131.1x, proprioceptive delay 0 or 20 ms (seeded). Ideal current external pose.",
+  "success_criterion": "No fall/stop or mat contact; complete GV and 5 s returned loco; final pelvis x > nominal box centre + 0.3 m.",
+  "limitations": "Simulation only, not a real-world success rate. Initial RAMP supported."
+}

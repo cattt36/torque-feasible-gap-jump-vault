@@ -1,0 +1,16 @@
+{
+  "backend": "sim",
+  "defaults": {
+    "loco": "wo_gait",
+    "preset": "C1",
+    "seconds": 70.0,
+    "viewer": false,
+    "seed": 0,
+    "placement_jitter": 0.0,
+    "friction_scale": 1.0,
+    "latency": 0.0
+  },
+  "controls": {
+    "mode": "automatic"
+  }
+}

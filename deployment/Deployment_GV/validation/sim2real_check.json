@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "mode": "offline",
+  "checks": [
+    "Separate sim/real profiles; Start/X/Y/A map to stand/jump/vault/stop; Select unbound; A must be the only remote stop",
+    "Manual sim2sim gamepad profile uses the same Start/X/Y/A + keyboard bindings as sim2real; Logitech D/X layouts decode rising edges, A latches stop",
+    "Unitree Start/X/Y are rising-edge commands; holding a button does not repeat",
+    "Read-only subscribe creates no publisher and never releases motion mode",
+    "A (bit 8), not Select (bit 3), latches on press and blocks arming after release",
+    "29 SDK joint mapping, pure torque fields, second effort clip, unused motors and CRC",
+    "Permuted policy joint order maps to the same SDK motor commands",
+    "RPC error, failed/stuck release, lost odometry and cancelled startup cannot arm",
+    "Policy stall produces fresh-feedback damping; fault cannot be cleared by new targets",
+    "Stale motor feedback produces zero torque, never damping based on stale velocity",
+    "Operator stop reaches motor writer without another policy tick",
+    "Rejected DDS writes and nonfinite IMU data latch faults"
+  ],
+  "scope": "In-memory fake SDK only; no hardware/network",
+  "native_sdk_installed": false
+}

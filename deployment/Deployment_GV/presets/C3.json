@@ -1,0 +1,133 @@
+{
+ "course": {
+  "pit": 1.15,
+  "h": 0.81,
+  "near": 2.166,
+  "obs": 8.913,
+  "y_box": 0.45,
+  "y_mat": 0.15000000000000002,
+  "yaw": 0.0,
+  "h_raw": 0.81
+ },
+ "course_map": {
+  "boxes": [
+   {
+    "center": [
+     2.7409999999999997,
+     0.15000000000000002,
+     0.025
+    ],
+    "half": [
+     0.575,
+     0.86,
+     0.025
+    ],
+    "mat": true
+   },
+   {
+    "center": [
+     8.913,
+     0.45,
+     0.405
+    ],
+    "half": [
+     0.153,
+     0.7,
+     0.405
+    ],
+    "mat": false
+   }
+  ],
+  "infl": 0.1
+ },
+ "pref": "vault",
+ "strict": false,
+ "go": true,
+ "judge": {
+  "S": {
+   "feasible": false,
+   "dist_ok": true,
+   "env_ok": false,
+   "p_succ": 0.7971,
+   "p_leg": 0.1752,
+   "why": "envelope (success 80 %, leg saturation 18 %)"
+  },
+  "L": {
+   "feasible": true,
+   "dist_ok": true,
+   "env_ok": true,
+   "p_succ": 0.8887,
+   "p_leg": 0.0421,
+   "why": ""
+  }
+ },
+ "site": {
+  "lidar_x": 0.0,
+  "lidar_yaw_deg": 0.0,
+  "top_bias": [
+   [
+    0.64,
+    0.03
+   ],
+   [
+    0.86,
+    0.05
+   ]
+  ],
+  "mat_dy": -0.3,
+  "infl": 0.1,
+  "_doc": "site calibration (README sec. 4). lidar_x: add to the LiDAR x readings to get distances from the pelvis start mark [m]; lidar_yaw_deg: course-axis reading of the LiDAR when the robot is aligned exactly with the course (straightedge); top_bias: rows [raw LiDAR box top, over-read] measured with both boxes from the start; mat_dy: mat centre y - box centre y; infl: mat margin in the height scan [m]"
+ },
+ "strategy": "vault",
+ "clip": "GapJumpVault-Large_029_k085_hp05",
+ "z_table": "z/GapJumpVault-Large_029_k085_hp05_z.npy",
+ "overridden": false,
+ "q0": [
+  -0.31200000643730164,
+  0.0,
+  0.0,
+  0.6690000295639038,
+  -0.3630000054836273,
+  0.0,
+  -0.31200000643730164,
+  0.0,
+  0.0,
+  0.6690000295639038,
+  -0.3630000054836273,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.20000000298023224,
+  0.20000000298023224,
+  0.0,
+  0.6000000238418579,
+  0.0,
+  0.0,
+  0.0,
+  0.20000000298023224,
+  -0.20000000298023224,
+  0.0,
+  0.6000000238418579,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "start_yaw": 0.0,
+ "trial": {
+  "trial": "GapJumpVault-Large_029",
+  "size": "L",
+  "k": 0.8915834522111271,
+  "dh": 0.03390000000000004,
+  "violation": 0.0,
+  "cost": 0.5863,
+  "stored": [
+   1.891367807893486,
+   3.1413678078934857,
+   8.551324726581075
+  ],
+  "d_pit": 0.2246,
+  "d_gap": 0.137,
+  "score": 0.3864
+ }
+}

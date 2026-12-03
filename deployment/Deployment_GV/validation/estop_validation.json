@@ -1,0 +1,197 @@
+{
+  "passed": true,
+  "scope": "Real software threads/processes, fake SDK; no physical motor/network",
+  "limitations": [
+    "Not a hard real-time bound",
+    "SIGKILL, host freeze, power and DDS loss require hardware protection",
+    "No physical braking distance or radio-link behavior tested"
+  ],
+  "threaded": [
+    {
+      "case": "operator",
+      "passed": true,
+      "first_stop_attempt_ms": 1.8755599994619843,
+      "output": "limited damping",
+      "transport_delivery_verified": false,
+      "reason": "keyboard d"
+    },
+    {
+      "case": "remote_A",
+      "passed": true,
+      "first_stop_attempt_ms": 1.3503070003935136,
+      "output": "limited damping",
+      "transport_delivery_verified": false,
+      "reason": "Unitree remote A emergency stop"
+    },
+    {
+      "case": "policy_stall",
+      "passed": true,
+      "first_stop_attempt_ms": 91.44179500071914,
+      "output": "limited damping",
+      "transport_delivery_verified": false,
+      "reason": "Policy watchdog timeout"
+    },
+    {
+      "case": "odom_loss",
+      "passed": true,
+      "first_stop_attempt_ms": 51.50798500108067,
+      "output": "limited damping",
+      "transport_delivery_verified": false,
+      "reason": "Odometry watchdog timeout"
+    },
+    {
+      "case": "lowstate_loss",
+      "passed": true,
+      "first_stop_attempt_ms": 51.15718000160996,
+      "output": "zero torque",
+      "transport_delivery_verified": false,
+      "reason": "Lowstate invalid/stale; zero torque"
+    },
+    {
+      "case": "invalid_IMU",
+      "passed": true,
+      "first_stop_attempt_ms": 1.765032000548672,
+      "output": "zero torque",
+      "transport_delivery_verified": false,
+      "reason": "Lowstate invalid/stale; zero torque"
+    },
+    {
+      "case": "DDS_error",
+      "passed": true,
+      "first_stop_attempt_ms": 3.6733000015374273,
+      "output": "limited damping",
+      "transport_delivery_verified": false,
+      "reason": "Motor write error: DDS motor Write failed"
+    }
+  ],
+  "process": [
+    {
+      "case": "d",
+      "passed": true,
+      "exit_code": 0,
+      "first_stop_attempt_ms": 1.8302050011698157,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 270,
+        "write_errors": 0,
+        "fault": "operator stop",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.23356537610664,
+        "period_p99_ms": 2.15415464102989,
+        "max_period_ms": 2.756781002972275
+      }
+    },
+    {
+      "case": "q",
+      "passed": true,
+      "exit_code": 0,
+      "first_stop_attempt_ms": 1.7597229998500552,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 260,
+        "write_errors": 0,
+        "fault": "operator stop",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.2449230037211,
+        "period_p99_ms": 2.1249401610839413,
+        "max_period_ms": 2.4729579999984708
+      }
+    },
+    {
+      "case": "EOF",
+      "passed": true,
+      "exit_code": 0,
+      "first_stop_attempt_ms": 1.6581199997744989,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 260,
+        "write_errors": 0,
+        "fault": "operator stop",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.1865599302467,
+        "period_p99_ms": 2.1844087401404977,
+        "max_period_ms": 2.6773749996209517
+      }
+    },
+    {
+      "case": "SIGINT",
+      "passed": true,
+      "exit_code": 130,
+      "first_stop_attempt_ms": 1.4812209992669523,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 250,
+        "write_errors": 0,
+        "fault": "KeyboardInterrupt: ",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.1963561961429,
+        "period_p99_ms": 2.1061214398650923,
+        "max_period_ms": 2.7808609993371647
+      }
+    },
+    {
+      "case": "SIGTERM",
+      "passed": true,
+      "exit_code": 130,
+      "first_stop_attempt_ms": 0.9744439994392451,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 250,
+        "write_errors": 0,
+        "fault": "SIGTERM",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.1430248385472,
+        "period_p99_ms": 2.172960241005058,
+        "max_period_ms": 2.958304998173844
+      }
+    },
+    {
+      "case": "SIGHUP",
+      "passed": true,
+      "exit_code": 130,
+      "first_stop_attempt_ms": 1.7787500000849832,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 250,
+        "write_errors": 0,
+        "fault": "SIGHUP",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.20900198620467,
+        "period_p99_ms": 2.1787980392400645,
+        "max_period_ms": 2.8233379998710006
+      }
+    },
+    {
+      "case": "single_key_d",
+      "passed": true,
+      "exit_code": 0,
+      "first_stop_attempt_ms": 1.2903019996883813,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 270,
+        "write_errors": 0,
+        "fault": "operator stop",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.2666504922777,
+        "period_p99_ms": 2.167353000695584,
+        "max_period_ms": 2.886589998524869
+      }
+    },
+    {
+      "case": "single_key_q",
+      "passed": true,
+      "exit_code": 0,
+      "first_stop_attempt_ms": 1.536363000923302,
+      "last_output": "limited damping",
+      "writer": {
+        "sent": 260,
+        "write_errors": 0,
+        "fault": "operator stop",
+        "max_torque_ratio": 0.04,
+        "observed_hz": 500.21234496792357,
+        "period_p99_ms": 2.0980026383767836,
+        "max_period_ms": 2.94361300257151
+      }
+    }
+  ]
+}

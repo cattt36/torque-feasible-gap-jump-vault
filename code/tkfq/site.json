@@ -1,0 +1,8 @@
+{
+ "_doc": "site calibration (README sec. 4). lidar_x: add to the LiDAR x readings to get distances from the pelvis start mark [m]; lidar_yaw_deg: course-axis reading of the LiDAR when the robot is aligned exactly with the course (straightedge); top_bias: rows [raw LiDAR box top, over-read] measured with both boxes from the start; mat_dy: mat centre y - box centre y; infl: mat margin in the height scan [m]",
+ "lidar_x": 0.0,
+ "lidar_yaw_deg": 0.0,
+ "top_bias": [[0.64, 0.03], [0.86, 0.05]],
+ "mat_dy": -0.30,
+ "infl": 0.10
+}

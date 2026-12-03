@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "scope": "Scripted Logitech pad events, real sim loop, no viewer",
+  "cases": {
+    "course": {
+      "passed": true,
+      "final_position": [
+        9.975389615572926,
+        0.48039016631689835,
+        0.7882551494689102
+      ],
+      "transitions": [
+        [
+          0.3000000000000002,
+          "RAMP"
+        ],
+        [
+          3.319999999999856,
+          "LOCO"
+        ],
+        [
+          6.9599999999994555,
+          "PREPARE"
+        ],
+        [
+          10.460000000000163,
+          "GV"
+        ],
+        [
+          19.779999999999916,
+          "RETURN"
+        ],
+        [
+          20.79999999999935,
+          "LOCO"
+        ]
+      ]
+    },
+    "estop": {
+      "passed": true,
+      "reason": "Gamepad A emergency stop",
+      "transitions": [
+        [
+          0.3000000000000002,
+          "RAMP"
+        ],
+        [
+          3.319999999999856,
+          "LOCO"
+        ],
+        [
+          4.979999999999674,
+          "DAMP"
+        ]
+      ]
+    }
+  }
+}
